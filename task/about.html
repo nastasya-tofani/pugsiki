@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Мир Мопсов — О мопсах</title>
+    <!-- ИЗМЕНЕНО: единая версия Bootstrap и относительный путь к общему CSS. -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <!-- ИЗМЕНЕНО: одинаковая стрелка на всех страницах, отступы в style.css. -->
+    <a href="#top" class="position-fixed bottom-0 end-0 m-4 z-3"><img src="../images/arrow.png" class="back-top" alt="Наверх" width="120"></a>
+    <!-- ИЗМЕНЕНО: единое адаптивное меню; active отмечает текущий раздел. -->
+    <nav class="navbar navbar-expand-xl custom-menu mb-4 p-2" id="top">
+        <div class="container-fluid">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Открыть меню"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul class="navbar-nav mx-auto text-center gap-2 fw-bold">
+                <li class="nav-item"><a class="nav-link" href="../task/index.html">Главная страница</a></li>
+                <li class="nav-item"><a class="nav-link active" href="../task/about.html" aria-current="page">О мопсах</a></li>
+                <li class="nav-item"><a class="nav-link" href="../task/gallery.html">Галерея</a></li>
+                <li class="nav-item"><a class="nav-link" href="../task/shop.html">Магазин</a></li>
+                <li class="nav-item"><a class="nav-link" href="../form/form.html">Анкета и заказ</a></li>
+                <li class="nav-item"><a class="nav-link" href="../Pasport/pasport.html">Паспорт</a></li>
+                <li class="nav-item"><a class="nav-link" href="../task/student.html">Об авторе</a></li>
+                <li class="nav-item"><a class="nav-link" href="https://ru.wikipedia.org/wiki/Мопс" target="_blank" rel="noopener">Википедия</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <hr>
+
+<!-- ИЗМЕНЕНО: относительные пути к ресурсам для публикации. -->
+
+<main>
+
+        <!-- Заголовок страницы -->
+        <h1 class="text-center">
+            Все об уходе за мопсом
+        </h1>
+
+        <p class="text-center fs-5 mb-4">
+            Мопсы требуют особого внимания к своему здоровью и внешнему виду.
+            На этой странице мы подробно разберем основные аспекты ухода.
+        </p>
+
+        <!-- Внутренняя навигация -->
+      <div class="d-flex justify-content-center flex-wrap gap-3 mb-5">
+
+    <a href="#feeding"
+       class="custom-link text-decoration-none fw-bold px-3 py-1">
+        Правильное питание
+    </a>
+
+    <a href="#hygiene"
+       class="custom-link text-decoration-none fw-bold px-3 py-1">
+        Гигиена и уход
+    </a>
+
+    <a href="#health"
+       class="custom-link text-decoration-none fw-bold px-3 py-1">
+        Здоровье
+    </a>
+
+</div>
+
+        <!-- Питание и гигиена -->
+        <div class="row g-3 mb-4">
+
+            <!-- Правильное питание -->
+            <div class="col-12 col-lg-6">
+
+                <section class="custom-card p-4 h-100" id="feeding">
+
+                    <h2>Правильное питание</h2>
+
+                    <p>
+                        Мопсы склонны к полноте, поэтому важно строго
+                        следить за их рационом. Если вы выбрали
+                        натуральное кормление, вот список разрешенных
+                        продуктов:
+                    </p>
+
+                    <ul>
+                        <li>Нежирное мясо (говядина, телятина, индейка)</li>
+                        <li>Морская рыба (без костей, отварная)</li>
+                        <li>Кисломолочные продукты (нежирный творог, кефир)</li>
+                        <li>Овощи (кабачок, тыква, морковь)</li>
+                        <li>Крупы (рис, гречка — в умеренных количествах)</li>
+                    </ul>
+
+                    <div class="text-center mt-4">
+
+                        <img src="../images/eat.jpg"
+                             width="400"
+                             alt="Мопс кушает из миски"
+                             class="img-fluid custom-image">
+
+                        <p class="fst-italic mt-2">
+                            Следите за порциями: мопсы готовы есть бесконечно.
+                        </p>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+            <!-- Гигиена -->
+            <div class="col-12 col-lg-6">
+
+                <section class="custom-card p-4 h-100" id="hygiene">
+
+                    <h2>Гигиена и уход за складками</h2>
+
+                    <p>
+                        Самое уязвимое место мопса на мордочке —
+                        это складочки. В них может скапливаться
+                        влага и грязь, что приводит к опрелостям
+                        и инфекциям. Процедуру очистки нужно
+                        проводить регулярно.
+                    </p>
+
+                    <h3>Пошаговая инструкция по чистке складок:</h3>
+
+                    <ol>
+                        <li>Успокойте собаку, посадите ее удобно перед собой.</li>
+                        <li>Возьмите чистый ватный диск (не используйте вату).</li>
+                        <li>Смочите диск лосьоном для ухода за складками или хлоргексидином.</li>
+                        <li>Аккуратно приподнимите складку над носом большим пальцем.</li>
+                        <li>Осторожно протрите кожу внутри складки, удаляя загрязнения.</li>
+                        <li>
+                            <strong>Обязательный шаг:</strong>
+                            возьмите сухой ватный диск и протрите насухо!
+                        </li>
+                    </ol>
+
+                    <div class="text-center mt-4">
+
+                        <img src="../images/Skladki.jpg"
+                             width="300"
+                             alt="Чистка складок мопса"
+                             class="img-fluid custom-image">
+
+                    </div>
+
+                </section>
+
+            </div>
+
+        </div>
+
+        <!-- Здоровье -->
+        <h2 id="health" class="text-center mb-4">
+            Здоровье и частые проблемы
+        </h2>
+
+        <section class="custom-card p-4">
+
+            <p class="text-center mb-4">
+                Как и у многих искусственно выведенных пород,
+                у мопсов есть свои слабости. Важно знать о них,
+                чтобы вовремя заметить симптомы.
+            </p>
+
+            <!-- Три информационных блока -->
+            <div class="row g-4">
+
+                <!-- Дыхание -->
+                <div class="col-12 col-md-4">
+
+                    <h4 class="fw-bold">Проблемы с дыханием</h4>
+
+                    <ul>
+                        <li>Храп во сне (нормально).</li>
+                        <li>Одышка после нагрузок.</li>
+                        <li>Тяжелое дыхание в жару.</li>
+                    </ul>
+
+                </div>
+
+                <!-- Глаза -->
+                <div class="col-12 col-md-4">
+
+                    <h4 class="fw-bold">Проблемы с глазами</h4>
+
+                    <ul>
+                        <li>Травмы роговицы.</li>
+                        <li>Выпадение слезной железы.</li>
+                    </ul>
+
+                </div>
+
+                <!-- Аллергии -->
+                <div class="col-12 col-md-4">
+
+                    <h4 class="fw-bold">Аллергии</h4>
+
+                    <ul>
+                        <li>Пищевая (на курицу или пшеницу).</li>
+                        <li>Контактная (на пыльцу).</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <!-- Фотографии -->
+            <div class="row g-4 mt-2 align-items-center">
+
+                <div class="col-12 col-md-4">
+
+                    <img src="../images/eye.jpg"
+                         alt="Здоровье мопса 1"
+                         class="img-fluid w-100 custom-image">
+
+                </div>
+
+                <div class="col-12 col-md-4">
+
+                    <img src="../images/Pug RN.jpg"
+                         alt="Мопс у ветеринара"
+                         class="img-fluid w-100 custom-image">
+
+                </div>
+
+                <div class="col-12 col-md-4">
+
+                    <img src="../images/Fly.jpg"
+                         alt="Здоровье мопса 2"
+                         class="img-fluid w-100 custom-image">
+
+                </div>
+
+            </div>
+
+            <p class="text-center fst-italic mt-4 mb-0">
+                Регулярные профилактические осмотры у ветеринара —
+                залог долгой и счастливой жизни вашего питомца.
+            </p>
+
+        </section>
+
+    </main>
+
+
+</body>
+</html>

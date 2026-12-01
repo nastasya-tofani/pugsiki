@@ -1,0 +1,56 @@
+[
+  {
+    "code": "01",
+    "title": "Мопс с характером",
+    "image": "../images/3.jpg",
+    "price": 150
+  },
+  {
+    "code": "02",
+    "title": "Обеденный перерыв",
+    "image": "../images/2.jpg",
+    "price": 180
+  },
+  {
+    "code": "03",
+    "title": "Маленький друг",
+    "image": "../images/mops.jpg",
+    "price": 160
+  },
+  {
+    "code": "04",
+    "title": "Кофейное настроение",
+    "image": "../images/11.jpg",
+    "price": 200
+  },
+  {
+    "code": "05",
+    "title": "Два друга",
+    "image": "../images/22.jpg",
+    "price": 190
+  },
+  {
+    "code": "06",
+    "title": "Весёлый мопс",
+    "image": "../images/33.jpg",
+    "price": 170
+  },
+  {
+    "code": "07",
+    "title": "Мопс на фотокарточке",
+    "image": "../images/Pug.jpg",
+    "price": 210
+  },
+  {
+    "code": "08",
+    "title": "Идеальный хвостик",
+    "image": "../images/tail.jpg",
+    "price": 140
+  },
+  {
+    "code": "09",
+    "title": "Мопс-компаньон",
+    "image": "../images/pasp.jpg",
+    "price": 160
+  }
+]

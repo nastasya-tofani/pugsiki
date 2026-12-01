@@ -1,144 +1,132 @@
-<!DOCTYPE html>
-<html lang="ru">
-<head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Мир Мопсов — Главная страница</title>
-    <!-- ИЗМЕНЕНО: единая версия Bootstrap и относительный путь к общему CSS. -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <link rel="stylesheet" href="../style.css">
-</head>
-<body>
-    <!-- ИЗМЕНЕНО: одинаковая стрелка на всех страницах, отступы в style.css. -->
-    <a href="#top" class="position-fixed bottom-0 end-0 m-4 z-3"><img src="../images/arrow.png" class="back-top" alt="Наверх" width="120"></a>
-    <!-- ИЗМЕНЕНО: единое адаптивное меню; active отмечает текущий раздел. -->
-    <nav class="navbar navbar-expand-xl custom-menu mb-4 p-2" id="top">
-        <div class="container-fluid">
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Открыть меню"><span class="navbar-toggler-icon"></span></button>
-            <div class="collapse navbar-collapse" id="navbarContent">
-                <ul class="navbar-nav mx-auto text-center gap-2 fw-bold">
-                <li class="nav-item"><a class="nav-link active" href="../task/index.html" aria-current="page">Главная страница</a></li>
-                <li class="nav-item"><a class="nav-link" href="../task/about.html">О мопсах</a></li>
-                <li class="nav-item"><a class="nav-link" href="../task/gallery.html">Галерея</a></li>
-                <li class="nav-item"><a class="nav-link" href="../task/shop.html">Магазин</a></li>
-                <li class="nav-item"><a class="nav-link" href="../form/form.html">Анкета и заказ</a></li>
-                <li class="nav-item"><a class="nav-link" href="../Pasport/pasport.html">Паспорт</a></li>
-                <li class="nav-item"><a class="nav-link" href="../task/student.html">Об авторе</a></li>
-                <li class="nav-item"><a class="nav-link" href="https://ru.wikipedia.org/wiki/Мопс" target="_blank" rel="noopener">Википедия</a></li>
-                </ul>
-            </div>
-        </div>
-    </nav>
-    <hr>
-
-<!-- ИЗМЕНЕНО: относительные пути к ресурсам для публикации. -->
-
 <h1>Добро пожаловать в мир мопсов!</h1>
 
-
-
-<!-- ИЗМЕНЕНО: внутренние ссылки оформлены общим классом и Bootstrap. -->
-<ul class="list-unstyled fs-5 ps-4">
- <li class="mb-3"><a href="#pug" class="custom-link text-decoration-none fw-bold px-3 py-1">Представители</a></li>
- <li class="mb-3"><a href="#history" class="custom-link text-decoration-none fw-bold px-3 py-1">История</a></li>
- <li class="mb-3"><a href="#character" class="custom-link text-decoration-none fw-bold px-3 py-1">Характер</a></li>
+<!-- Внутренняя навигация -->
+<ul class="list-unstyled fs-5">
+    <li class="mb-3">
+        <a href="#pug" class="custom-link text-decoration-none p-2">Представители</a>
+    </li>
+    <li class="mb-3">
+        <a href="#history" class="custom-link text-decoration-none p-2">История</a>
+    </li>
+    <li class="mb-3">
+        <a href="#character" class="custom-link text-decoration-none p-2">Характер</a>
+    </li>
 </ul>
-    
-    <p>Этот сайт посвящен одной из самых очаровательных и древних пород собак — <strong>мопсам</strong>. Здесь вы найдете много интересной информации об их характере, особенностях ухода и сможете посмотреть забавные фотографии.</p>
-    
-    <p>Мопсы — это маленькие собачки с большим сердцем. Они известны своими морщинистыми мордочками, закрученными хвостиками и невероятной преданностью своим хозяевам.</p>
 
+<p>Этот сайт посвящен одной из самых очаровательных и древних пород собак — <strong>мопсам</strong>. Здесь вы найдете много интересной информации об их характере, особенностях ухода и сможете посмотреть забавные фотографии.</p>
 
-          
-    <h2 id="pug">Типичные представители породы:</h2>
-            
-       
-  
-<div class="row g-3 m-2">
+<p>Мопсы — это маленькие собачки с большим сердцем. Они известны своими морщинистыми мордочками, закрученными хвостиками и невероятной преданностью своим хозяевам.</p>
 
-    <div class="col-12 col-md-4">
-        <img src="../images/3.jpg" alt="Мопс 1"
-             class="img-fluid w-100 custom-image">
+<!-- Представители породы -->
+<h2 id="pug">Типичные представители породы:</h2>
+
+<div class="row g-3 mb-4">
+    <div class="col-md-4">
+        <img src="../images/3.jpg" alt="Мопс 1" class="img-fluid w-100 rounded">
     </div>
 
-    <div class="col-12 col-md-4">
-        <img src="../images/2.jpg" alt="Мопс 2"
-             class="img-fluid w-100 custom-image">
+    <div class="col-md-4">
+        <img src="../images/2.jpg" alt="Мопс 2" class="img-fluid w-100 rounded">
     </div>
 
-    <div class="col-12 col-md-4">
-        <img src="../images/mops.jpg" alt="Мопс 3"
-             class="img-fluid w-100 custom-image">
+    <div class="col-md-4">
+        <img src="../images/mops.jpg" alt="Мопс 3" class="img-fluid w-100 rounded">
     </div>
-
 </div>
-    
-    <!-- ИЗМЕНЕНО: история — две колонки Bootstrap вместо таблицы. -->
-<section class="row g-3 my-4">
- <div class="col-12 col-lg-6"><div class="custom-card p-4 mb-3">
+
+<!-- История -->
 <h2 id="history">Немного истории</h2>
-<h3>Древний Китай</h3>
-<p>Порода была выведена во времена династии Хань как компаньоны для императорской семьи и знати. Мопсы (тогда их называли «Ло Цзе» или «Сычуаньские пай») жили в огромной роскоши, а к некоторым собакам даже приставляли личную солдатскую охрану.</p>
-<a href="https://ru.wikipedia.org/wiki/Мопс">Читать подробнее об истории породы...</a>
-</div><div class="custom-card p-4">
-<h3>Прибытие в Европу</h3>
-<p>Голландские купцы Ост-Индской компании привезли этих собак в Европу. Порода быстро стала официальным талисманом королевского дома Оранских в Нидерландах после того, как мопс по кличке Помпи спас принца Вильгельма Тихого от наемных убийц в военном лагере, вовремя подняв лай.</p>
-</div></div>
- <div class="col-12 col-lg-6"><div class="custom-card p-4 h-100 text-center">
-<p><b>Императорский питомец:</b></p>
-<img alt="Мопс в Китае" class="img-fluid custom-image" src="../images/Pug_Chine.jpg" width="90%"/>
-</div></div>
+
+<section class="row g-3 mb-4">
+
+    <div class="col-lg-6">
+        <div class="custom-card p-3 mb-3">
+            <h3>Древний Китай</h3>
+
+            <p>Порода была выведена во времена династии Хань как компаньоны для императорской семьи и знати. Мопсы жили в огромной роскоши, а к некоторым собакам даже приставляли личную солдатскую охрану.</p>
+
+            <a href="https://ru.wikipedia.org/wiki/Мопс">
+                Читать подробнее об истории породы...
+            </a>
+        </div>
+
+        <div class="custom-card p-3">
+            <h3>Прибытие в Европу</h3>
+
+            <p>Голландские купцы Ост-Индской компании привезли этих собак в Европу. Порода стала талисманом королевского дома Оранских после того, как мопс по кличке Помпи спас принца Вильгельма Тихого.</p>
+        </div>
+    </div>
+
+    <div class="col-lg-6">
+        <div class="custom-card p-3 text-center">
+            <h3>Императорский питомец</h3>
+            <img src="../images/Pug_Chine.jpg"
+                 alt="Мопс в Китае"
+                 class="img-fluid rounded">
+        </div>
+    </div>
+
 </section>
 
-   
-        <!-- ИЗМЕНЕНО: характер — адаптивные колонки вместо rowspan и colspan. -->
-<section class="my-4"><div class="text-center mb-3">
+<!-- Характер -->
 <h2 id="character">Какой у них характер?</h2>
-<p>Это настоящие собаки-компаньоны. Они не созданы для охраны или долгих пробежек, их главная задача, быть рядом с человеком и дарить радость.</p>
-</div><div class="row g-3">
- <div class="col-12 col-lg-6"><div class="custom-card p-3 h-100 text-center">
-<img alt="Мопс в Китае" class="img-fluid custom-image" src="../images/perfect.jpg" width="80%"/>
-</div></div>
- <div class="col-12 col-lg-6"><div class="row g-3"><div class="col-12 col-md-6"><div class="custom-card p-3 h-100"><h3>Какие они?</h3>
-<ul>
-<li>
 
-<p><b>Дружелюбные:</b><br/>
-                    Отлично ладят с детьми, гостями и другими животными.</p>
-</li>
-<li>
-<p><b>Спокойные:</b><br/>
-                Любят уютно поспать на диване (и забавно при этом храпят).</p>
-</li>
-<li>
-<p><b>Умные, но хитрые:</b><br/>
-                 Легко понимают команды, но выполняют их только за вкусное вознаграждение.</p>
-</li>
-</ul>
-</div></div><div class="col-12 col-md-6"><div class="custom-card p-3 h-100">
-<h2>Мопсы в поп-культуре</h2>
-<p>Благодаря своей невероятной харизме и забавной мимике, мопсы часто становятся настоящими звездами экранов. Самые известные из них:</p>
-<ul>
-<li><b>Фрэнк из фильма «Люди в черном»:</b> Инопланетянин, скрывающийся в теле мопса. Он обожает песню <i>«I Will Survive»</i> и постоянно ворчит.</li>
-<li><b>Перси из мультфильма «Покахонтас»:</b> Избалованный, но очень смешной питомец губернатора, который любит принимать ванны с пеной.</li>
-</ul>
-</div></div><div class="col-12"><div class="custom-card p-3 text-center">
-<h2>Интересный факт</h2>
-<p><i>Вы знали?</i> Знаменитый хвостик мопса считается эталонным, если он плотно прилегает к спине и делает ровно два полных завитка!</p>
-</div></div></div></div>
- </div></section>
-  
-       <!-- ИЗМЕНЕНО: центрирование и закругление через классы. -->
-<p class="text-center">
-    <b>Тот самый хвостик!</b><br>
-    (Нажми, чтобы увеличить)<br><br>
-    
-    <a href="tail_page.html" target="_blank">
-        <img src="../images/tail.jpg" alt="Хвост мопса" width="100" class="img-fluid custom-image">
+<p>Это настоящие собаки-компаньоны. Они не созданы для охраны или долгих пробежек, их главная задача — быть рядом с человеком и дарить радость.</p>
+
+<section class="row g-3 mb-4">
+
+    <div class="col-lg-4">
+        <div class="custom-card p-3 text-center">
+            <img src="../images/perfect.jpg"
+                 alt="Мопс"
+                 class="img-fluid rounded">
+        </div>
+    </div>
+
+    <div class="col-lg-4">
+        <div class="custom-card p-3">
+            <h3>Какие они?</h3>
+
+            <ul>
+                <li><b>Дружелюбные:</b> отлично ладят с детьми, гостями и другими животными.</li>
+
+                <li><b>Спокойные:</b> любят уютно поспать на диване.</li>
+
+                <li><b>Умные, но хитрые:</b> легко понимают команды, но выполняют их за вознаграждение.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="col-lg-4">
+        <div class="custom-card p-3">
+            <h3>Мопсы в поп-культуре</h3>
+
+            <p>Мопсы часто становятся звездами экранов.</p>
+
+            <ul>
+                <li><b>Фрэнк из фильма «Люди в черном»:</b> инопланетянин, скрывающийся в теле мопса.</li>
+
+                <li><b>Перси из мультфильма «Покахонтас»:</b> избалованный, но смешной питомец губернатора.</li>
+            </ul>
+        </div>
+    </div>
+
+</section>
+
+
+<section class="custom-card p-3 mb-4 text-center">
+    <h3>Интересный факт</h3>
+
+    <p>Двойной завиток хвоста мопса считается особенно желательным признаком породы.</p>
+
+    <p><b>Тот самый хвостик!</b></p>
+
+    <a href="tail_page.html" target="_blank" rel="noopener">
+        <img src="../images/tail.jpg"
+             alt="Хвост мопса"
+             width="100"
+             class="img-fluid rounded">
     </a>
-</p>
-      
 
-</body>
-</html>
+    <p>Нажми, чтобы увеличить.</p>
+</section>

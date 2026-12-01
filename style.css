@@ -1,8 +1,7 @@
-/* Общий внешний вид сайта */
+/* Общий внешний вид */
 body {
     font-family: "Comic Sans MS", sans-serif;
-    background-color: #FAFAFA;
-    background-image: url("images/background.jpg");
+    background: #fafafa url("images/background.jpg");
     color: #333;
     padding: 24px;
 }
@@ -11,25 +10,23 @@ body {
 .custom-menu {
     background-color: #FDEEE2;
     border-radius: 15px;
-    font-size: 16px;
     font-weight: bold;
 }
 
-.custom-menu .navbar-nav .nav-link {
+.custom-menu .nav-link {
     color: #333;
 }
 
-/* Выделение активной страницы и наведение */
-.custom-menu .navbar-nav .nav-link.active,
-.custom-menu .navbar-nav .nav-link:hover {
+.custom-menu .nav-link.active,
+.custom-menu .nav-link:hover {
     color: #d373ff;
 }
 
-.custom-menu .navbar-nav .nav-link:active {
-    color: rgb(0, 163, 245);
+.custom-menu .nav-link:active {
+    color: #00a3f5;
 }
 
-/* Фиолетовые кнопки */
+/* Кнопки */
 .custom-button {
     background-color: #d373ff;
     color: white;
@@ -41,7 +38,7 @@ body {
     color: white;
 }
 
-/* Кнопки внутренней навигации */
+/* Внутренние ссылки */
 .custom-link {
     background-color: #FDEEE2;
     color: #1e1413;
@@ -52,14 +49,15 @@ body {
     color: #d373ff;
 }
 
-/* Общие информационные карточки */
+/* Карточки */
 .custom-card {
     background-color: #FDEEE2;
     border-radius: 10px;
 }
 
 /* Закругление фотографий */
-.custom-image {
+.custom-image,
+.passport-photo {
     border-radius: 10px;
 }
 
@@ -76,59 +74,52 @@ body {
     border: 5px solid white;
 }
 
-/* Ветеринарный паспорт */
+/* Паспорт */
 .passport-card {
     max-width: 800px;
-    background-color: #FDEEE2;
     border-radius: 15px;
     border: 2px solid #E6D0CE;
 }
 
-.passport-photo {
-    border-radius: 10px;
-}
-
-/* ИЗМЕНЕНО: размеры карточек магазина
-   по примеру преподавателя */
+/* Карточки магазина */
 .shop-card {
     width: 310px;
     max-width: 100%;
 }
 
-/* ИЗМЕНЕНО: одинаковый размер фотографий товаров
-   без обрезки и искажения */
-.shop-image {
-    width: 180px;
+/* Фотографии магазина */
+.shop-image,
+.person-photo {
     max-width: 100%;
     height: 180px;
+}
+
+.shop-image {
+    width: 180px;
     object-fit: contain;
 }
 
-/* НОВОЕ: фиолетовые переключатели и галочки */
+.person-photo {
+    width: 160px;
+    object-fit: cover;
+}
+
+/* активные переключатели */
 .form-check-input:checked {
     background-color: #d373ff;
     border-color: #d373ff;
 }
 
-/* НОВОЕ: фиолетовое выделение полей ввода */
+/* поле ввода */
 .form-control:focus {
     border-color: #d373ff;
-    box-shadow: 0 0 0 0.25rem rgba(211, 115, 255, 0.25);
+    box-shadow: none;
 }
 
-/* Фотографии на странице об авторе */
-.person-photo {
-    width: 160px;
-    max-width: 100%;
-    height: 180px;
-    object-fit: cover;
-}
-
-/* Адаптивность для смартфонов */
+/* для телефонов */
 @media (max-width: 575px) {
     body {
-        padding: 12px;
-        padding-bottom: 75px;
+        padding: 12px 12px 75px;
     }
 
     .back-top {

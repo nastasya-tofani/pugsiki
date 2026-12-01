@@ -4,7 +4,6 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <!-- ИСПРАВЛЕНО: название страницы -->
     <title>Мир Мопсов — Магазин</title>
 
     <!-- Bootstrap CSS -->
@@ -19,7 +18,6 @@
 
 <body>
 
-    <!-- Кнопка наверх -->
     <a href="#top" class="position-fixed bottom-0 end-0 m-4 z-3">
         <img src="../images/arrow.png"
              class="back-top" alt="Наверх" width="120">
@@ -57,7 +55,7 @@
                         <a class="nav-link" href="../task/gallery.html">Галерея</a>
                     </li>
 
-                    <!-- ИСПРАВЛЕНО: активная страница — магазин -->
+                
                     <li class="nav-item">
                         <a class="nav-link active" href="../task/shop.html" aria-current="page">Магазин</a>
                     </li>
@@ -98,7 +96,7 @@
             Выберите открытку с мопсом и количество экземпляров.
         </p>
 
-        <!-- Внутренняя навигация -->
+        <!-- навигация -->
         <div class="d-flex justify-content-center flex-wrap gap-3 mb-4">
 
             <a href="#catalog"
@@ -143,19 +141,19 @@
 
         </div>
 
-        <!-- Форма отправки заказа на удалённый сервер -->
+        <!-- Форма -->
         <form action="https://www.bing.com/search"
               method="get" target="_blank">
 
             <input type="hidden" name="q"
                    value="Заказ фотокарточек">
 
-            <!-- Карточки товаров создаются через shop.js -->
+            <!-- Карточки товаров -->
             <div id="node_for_insert"
                  class="d-flex flex-wrap justify-content-center gap-3">
             </div>
 
-            <!-- Оформление заказа -->
+            <!-- заказ -->
             <section id="order" class="custom-card p-4 mt-4">
 
                 <h2>Оформление заказа</h2>
@@ -176,7 +174,7 @@
 
     </main>
 
-    <!-- ИСПРАВЛЕНО: подключение JavaScript магазина вместо student.js -->
+
     <script src="shop.js" defer></script>
 
 </body>

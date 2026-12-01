@@ -1,3 +1,4 @@
+/* Общий вид сайта */
 body {
     font-family: "Comic Sans MS", sans-serif;
     background-color: #FAFAFA;
@@ -6,21 +7,29 @@ body {
     padding: 24px;
 }
 
+/* Главное меню */
 .custom-menu {
     background-color: #FDEEE2;
     border-radius: 15px;
     font-weight: bold;
 }
 
+/* Цвет ссылок меню */
 .custom-menu .nav-link {
     color: #333;
 }
 
-.custom-menu .nav-link.active,
+/* Активная страница */
+.custom-menu .nav-link.active {
+    color: #d373ff;
+}
+
+/* Наведение на ссылку */
 .custom-menu .nav-link:hover {
     color: #d373ff;
 }
 
+/* Кнопки */
 .custom-button {
     background-color: #d373ff;
     color: white;
@@ -32,6 +41,7 @@ body {
     color: white;
 }
 
+/* Внутренние ссылки */
 .custom-link {
     background-color: #FDEEE2;
     color: #333;
@@ -42,15 +52,18 @@ body {
     color: #d373ff;
 }
 
+/* Информационные карточки */
 .custom-card {
     background-color: #FDEEE2;
     border-radius: 10px;
 }
 
+/* Фотографии */
 .custom-image {
     border-radius: 10px;
 }
 
+/* Галерея */
 .gallery-container {
     background-image: url("images/backround3.jpg");
     border-radius: 15px;
@@ -63,6 +76,7 @@ body {
     border: 5px solid white;
 }
 
+/* Паспорт */
 .passport-card {
     max-width: 800px;
     background-color: #FDEEE2;
@@ -74,6 +88,13 @@ body {
     border-radius: 10px;
 }
 
+/* Карточки магазина */
+.shop-card {
+    width: 310px;
+    max-width: 100%;
+}
+
+/* товары */
 .shop-image {
     width: 180px;
     max-width: 100%;
@@ -81,6 +102,7 @@ body {
     object-fit: contain;
 }
 
+/* Фотографии участников */
 .person-photo {
     width: 160px;
     max-width: 100%;
@@ -88,6 +110,7 @@ body {
     object-fit: cover;
 }
 
+/* для телефонов */
 @media (max-width: 575px) {
     body {
         padding: 12px;

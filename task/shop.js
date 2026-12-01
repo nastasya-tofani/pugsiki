@@ -1,17 +1,17 @@
-// Загрузка товаров из JSON-файла.
+// Загрузка товаров из json
 async function sort() {
 
     let response = await fetch("shop.json");
     let content = await response.json();
 
-    // Сортировка товаров по цене или названию.
+    // Сортировк по цене или названию
     if (document.getElementById("price").checked) {
         content.sort((a, b) => a.price - b.price);
     } else {
         content.sort((a, b) => a.title.localeCompare(b.title));
     }
 
-    // Поиск товаров по названию, артикулу и цене.
+    // Поиск товаров по названию, артикулу и цене
     let word = document.getElementById("search").value.toLowerCase();
 
     content = content.filter(product =>
@@ -20,11 +20,11 @@ async function sort() {
         String(product.price).includes(word)
     );
 
-    // Очищаем контейнер перед выводом товаров.
+    // Очищаем контейнер
     let node = document.getElementById("node_for_insert");
     node.innerHTML = "";
 
-    // Создаём карточки товаров из JSON.
+    // Создаём карточки товаров из json
     for (let product of content) {
 
         node.innerHTML += `
@@ -35,8 +35,6 @@ async function sort() {
                      alt="${product.title}">
 
                 <h5 class="mt-3">${product.title}</h5>
-
-                <!-- ИСПРАВЛЕНО: выводим только поля, которые есть в JSON. -->
 
                 <p>Артикул: ${product.code}</p>
 

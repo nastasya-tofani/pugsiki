@@ -1,4 +1,4 @@
-// НОВОЕ: данные программы и участников загружаются из отдельного JSON.
+
 async function showStudent() {
     const response = await fetch("student.json");
     if (!response.ok) throw new Error("Файл не найден");
@@ -9,7 +9,7 @@ async function showStudent() {
     if (data.program.url) programLink.href = data.program.url;
     else programLink.textContent += " — [вставьте ссылку]";
     const container = document.getElementById("people-list");
-    // Один цикл создаёт три однотипные карточки. Пустые данные явно отмечены.
+
     for (const person of data.people) {
         let links = "";
         for (const link of person.links) {
@@ -28,7 +28,7 @@ async function showStudent() {
             </div>`);
     }
 }
-// НОВОЕ: понятное сообщение при ошибке загрузки файла.
+
 showStudent().catch(function () {
     document.getElementById("student-status").textContent = "Не удалось загрузить student.json. Откройте сайт через веб-сервер.";
 });

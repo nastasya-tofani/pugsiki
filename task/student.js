@@ -10,7 +10,7 @@ async function showStudent() {
     let container = document.getElementById("people-list");
     container.innerHTML = "";
 
-    // Перебор участников и их ссылок.
+    // Перебор 
     for (let key in data.people) {
         let person = data.people[key];
         let links = "";
@@ -27,7 +27,7 @@ async function showStudent() {
             email = `<a href="mailto:${person.email}">${person.email}</a>`;
         }
 
-        // Добавляем карточку в контейнер.
+        // Добавляем карточку
         container.innerHTML += `
             <div class="col-12 col-md-6 col-lg-4">
                 <div class="custom-card p-4 h-100">

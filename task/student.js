@@ -30,13 +30,13 @@ async function showStudent() {
         // Добавляем карточку в контейнер.
         container.innerHTML += `
             <div class="col-12 col-md-6 col-lg-4">
-                <article class="custom-card p-4 h-100">
+                <div class="custom-card p-4 h-100">
                     <img src="${person.photo}" class="person-photo custom-image mb-3" alt="${person.role}">
                     <h3 class="h5">${person.role}</h3>
                     <p class="fw-bold">${person.name}</p>
                     <p>Почта: ${email}</p>
                     ${links}
-                </article>
+                </div>
             </div>`;
     }
 }

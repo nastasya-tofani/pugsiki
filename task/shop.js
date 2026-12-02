@@ -1,4 +1,4 @@
-// Выбор сортировки по примеру преподавателя.
+
 function sort() {
     if (document.getElementById("price").checked) {
         getResponce();
@@ -11,7 +11,6 @@ function search() {
     sort();
 }
 
-// Загрузка JSON и сортировка по цене.
 async function getResponce() {
     let response = await fetch("shop.json");
     let content = await response.text();
@@ -20,7 +19,7 @@ async function getResponce() {
     showProducts(content);
 }
 
-// Сортировка по названию.
+
 async function getResponce1() {
     let response = await fetch("shop.json");
     let content = await response.text();
@@ -35,7 +34,7 @@ async function getResponce1() {
     showProducts(content);
 }
 
-// Общая функция вывода карточек.
+// вывод карточек
 function showProducts(content) {
     let word = document.getElementById("search").value.toLowerCase();
     let content_filter = content.filter(product =>

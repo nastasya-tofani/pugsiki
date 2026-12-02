@@ -1,4 +1,4 @@
-// Загрузка данных из JSON, как в примере магазина.
+// Загрузка данных из json
 async function showStudent() {
     let response = await fetch("student.json");
     let content = await response.text();
